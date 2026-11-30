@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026/11/30 오후 10:00:00",
+  "lastUpdated": "2026/12/1 오전 8:00:00",
   "_note": "실측·사실 기반 값만 수집. ERP 값은 ERP API 직접 조회(2026-10-07~). 조회 실패 항목은 null(가짜값 금지).",
   "businessHealth": {
     "arr": null,
@@ -73,12 +73,12 @@
   },
   "erp": {
     "source": "ERP API (live)",
-    "snapshotAt": "2026-11-30T13:00:37.149Z",
+    "snapshotAt": "2026-11-30T23:00:37.989Z",
     "ageHours": 0,
     "stale": false,
-    "month": "2026-11",
+    "month": "2026-12",
     "revenue": {
-      "total": 6715000,
+      "total": 0,
       "agent": null,
       "photobooth": null
     },
@@ -86,11 +86,11 @@
       "total": 0
     },
     "profit": {
-      "total": 6715000
+      "total": 0
     },
     "bepProgress": null,
     "events": {
-      "thisMonth": 16
+      "thisMonth": 10
     },
     "agents": null,
     "alerts": [
@@ -113,7 +113,7 @@
     "total": {
       "published": 1,
       "local": 155,
-      "totalDownloads": 96
+      "totalDownloads": 99
     },
     "downloadTrend": [
       {
@@ -234,18 +234,23 @@
       },
       {
         "date": "2026-11-30",
-        "downloads": 96
+        "downloads": 99
       }
     ],
     "topSkills": [
       {
         "name": "brand-voice",
-        "downloads": 96
+        "downloads": 99
       }
     ]
   },
   "agentGrowth": {
     "autonomousActions": [
+      {
+        "time": "2026/12/1 오전 8:00:00",
+        "action": "대시보드 데이터 자동 수집",
+        "result": "success"
+      },
       {
         "time": "2026/11/30 오후 10:00:00",
         "action": "대시보드 데이터 자동 수집",
@@ -290,11 +295,6 @@
         "time": "2026/11/28 오전 8:00:00",
         "action": "대시보드 데이터 자동 수집",
         "result": "success"
-      },
-      {
-        "time": "2026/11/27 오후 10:00:00",
-        "action": "대시보드 데이터 자동 수집",
-        "result": "success"
       }
     ]
   },
@@ -332,6 +332,11 @@
       }
     ],
     "recentEvents": [
+      {
+        "time": "2026/12/1 오전 8:00:00",
+        "type": "system",
+        "message": "📊 데이터 자동 수집 (99 DL)"
+      },
       {
         "time": "2026/11/30 오후 10:00:00",
         "type": "system",
@@ -474,11 +479,6 @@
       },
       {
         "time": "2026/11/21 오후 2:00:00",
-        "type": "system",
-        "message": "📊 데이터 자동 수집 (0 DL)"
-      },
-      {
-        "time": "2026/11/21 오전 8:00:00",
         "type": "system",
         "message": "📊 데이터 자동 수집 (0 DL)"
       }
