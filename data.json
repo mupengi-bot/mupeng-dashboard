@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026/12/7 오후 2:00:00",
+  "lastUpdated": "2026/12/7 오후 10:00:00",
   "_note": "실측·사실 기반 값만 수집. ERP 값은 ERP API 직접 조회(2026-10-07~). 조회 실패 항목은 null(가짜값 금지).",
   "businessHealth": {
     "arr": null,
@@ -73,7 +73,7 @@
   },
   "erp": {
     "source": "ERP API (live)",
-    "snapshotAt": "2026-12-07T05:00:36.341Z",
+    "snapshotAt": "2026-12-07T13:00:40.946Z",
     "ageHours": 0,
     "stale": false,
     "month": "2026-12",
@@ -247,6 +247,11 @@
   "agentGrowth": {
     "autonomousActions": [
       {
+        "time": "2026/12/7 오후 10:00:00",
+        "action": "대시보드 데이터 자동 수집",
+        "result": "success"
+      },
+      {
         "time": "2026/12/7 오후 2:00:00",
         "action": "대시보드 데이터 자동 수집",
         "result": "success"
@@ -290,11 +295,6 @@
         "time": "2026/12/4 오후 10:00:00",
         "action": "대시보드 데이터 자동 수집",
         "result": "success"
-      },
-      {
-        "time": "2026/12/4 오후 2:00:00",
-        "action": "대시보드 데이터 자동 수집",
-        "result": "success"
       }
     ]
   },
@@ -332,6 +332,11 @@
       }
     ],
     "recentEvents": [
+      {
+        "time": "2026/12/7 오후 10:00:00",
+        "type": "system",
+        "message": "📊 데이터 자동 수집 (137 DL)"
+      },
       {
         "time": "2026/12/7 오후 2:00:00",
         "type": "system",
@@ -476,11 +481,6 @@
         "time": "2026/11/28 오전 8:00:00",
         "type": "system",
         "message": "📊 데이터 자동 수집 (74 DL)"
-      },
-      {
-        "time": "2026/11/27 오후 10:00:00",
-        "type": "system",
-        "message": "📊 데이터 자동 수집 (67 DL)"
       }
     ]
   }
