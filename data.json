@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026/12/18 오전 8:00:00",
+  "lastUpdated": "2026/12/18 오후 2:00:00",
   "_note": "실측·사실 기반 값만 수집. ERP 값은 ERP API 직접 조회(2026-10-07~). 조회 실패 항목은 null(가짜값 금지).",
   "businessHealth": {
     "arr": null,
@@ -73,12 +73,12 @@
   },
   "erp": {
     "source": "ERP API (live)",
-    "snapshotAt": "2026-12-17T23:00:27.340Z",
+    "snapshotAt": "2026-12-18T05:00:24.496Z",
     "ageHours": 0,
     "stale": false,
     "month": "2026-12",
     "revenue": {
-      "total": 1485000,
+      "total": 3355000,
       "agent": null,
       "photobooth": null
     },
@@ -86,7 +86,7 @@
       "total": 0
     },
     "profit": {
-      "total": 1485000
+      "total": 3355000
     },
     "bepProgress": null,
     "events": {
@@ -101,10 +101,14 @@
       {
         "type": "event_d7",
         "count": 1
+      },
+      {
+        "type": "event_d1",
+        "count": 1
       }
     ],
     "dataEntryGap": {
-      "lastPaymentAt": "2026-12-01",
+      "lastPaymentAt": "2026-12-16",
       "lastCostAt": "2026-11-30"
     },
     "failed": []
@@ -113,13 +117,9 @@
     "total": {
       "published": 1,
       "local": 156,
-      "totalDownloads": 198
+      "totalDownloads": 200
     },
     "downloadTrend": [
-      {
-        "date": "2026-11-18",
-        "downloads": 0
-      },
       {
         "date": "2026-11-19",
         "downloads": 0
@@ -235,17 +235,26 @@
       {
         "date": "2026-12-17",
         "downloads": 198
+      },
+      {
+        "date": "2026-12-18",
+        "downloads": 200
       }
     ],
     "topSkills": [
       {
         "name": "brand-voice",
-        "downloads": 198
+        "downloads": 200
       }
     ]
   },
   "agentGrowth": {
     "autonomousActions": [
+      {
+        "time": "2026/12/18 오후 2:00:00",
+        "action": "대시보드 데이터 자동 수집",
+        "result": "success"
+      },
       {
         "time": "2026/12/18 오전 8:00:00",
         "action": "대시보드 데이터 자동 수집",
@@ -290,11 +299,6 @@
         "time": "2026/12/15 오후 2:00:00",
         "action": "대시보드 데이터 자동 수집",
         "result": "success"
-      },
-      {
-        "time": "2026/12/15 오전 8:00:00",
-        "action": "대시보드 데이터 자동 수집",
-        "result": "success"
       }
     ]
   },
@@ -329,9 +333,18 @@
       {
         "type": "event_d7",
         "count": 1
+      },
+      {
+        "type": "event_d1",
+        "count": 1
       }
     ],
     "recentEvents": [
+      {
+        "time": "2026/12/18 오후 2:00:00",
+        "type": "system",
+        "message": "📊 데이터 자동 수집 (200 DL)"
+      },
       {
         "time": "2026/12/18 오전 8:00:00",
         "type": "system",
@@ -474,11 +487,6 @@
       },
       {
         "time": "2026/12/8 오후 10:00:00",
-        "type": "system",
-        "message": "📊 데이터 자동 수집 (140 DL)"
-      },
-      {
-        "time": "2026/12/8 오후 2:00:00",
         "type": "system",
         "message": "📊 데이터 자동 수집 (140 DL)"
       }
