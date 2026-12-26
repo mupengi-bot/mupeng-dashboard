@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026/12/26 오전 8:00:00",
+  "lastUpdated": "2026/12/26 오후 2:00:00",
   "_note": "실측·사실 기반 값만 수집. ERP 값은 ERP API 직접 조회(2026-10-07~). 조회 실패 항목은 null(가짜값 금지).",
   "businessHealth": {
     "arr": null,
@@ -73,7 +73,7 @@
   },
   "erp": {
     "source": "ERP API (live)",
-    "snapshotAt": "2026-12-25T23:00:23.342Z",
+    "snapshotAt": "2026-12-26T05:00:23.063Z",
     "ageHours": 0,
     "stale": false,
     "month": "2026-12",
@@ -104,7 +104,7 @@
       },
       {
         "type": "event_d7",
-        "count": 2
+        "count": 1
       }
     ],
     "dataEntryGap": {
@@ -120,10 +120,6 @@
       "totalDownloads": 240
     },
     "downloadTrend": [
-      {
-        "date": "2026-11-26",
-        "downloads": 57
-      },
       {
         "date": "2026-11-27",
         "downloads": 74
@@ -239,6 +235,10 @@
       {
         "date": "2026-12-25",
         "downloads": 240
+      },
+      {
+        "date": "2026-12-26",
+        "downloads": 240
       }
     ],
     "topSkills": [
@@ -250,6 +250,11 @@
   },
   "agentGrowth": {
     "autonomousActions": [
+      {
+        "time": "2026/12/26 오후 2:00:00",
+        "action": "대시보드 데이터 자동 수집",
+        "result": "success"
+      },
       {
         "time": "2026/12/26 오전 8:00:00",
         "action": "대시보드 데이터 자동 수집",
@@ -294,11 +299,6 @@
         "time": "2026/12/23 오후 2:00:00",
         "action": "대시보드 데이터 자동 수집",
         "result": "success"
-      },
-      {
-        "time": "2026/12/23 오전 8:00:00",
-        "action": "대시보드 데이터 자동 수집",
-        "result": "success"
       }
     ]
   },
@@ -336,10 +336,15 @@
       },
       {
         "type": "event_d7",
-        "count": 2
+        "count": 1
       }
     ],
     "recentEvents": [
+      {
+        "time": "2026/12/26 오후 2:00:00",
+        "type": "system",
+        "message": "📊 데이터 자동 수집 (240 DL)"
+      },
       {
         "time": "2026/12/26 오전 8:00:00",
         "type": "system",
@@ -484,11 +489,6 @@
         "time": "2026/12/16 오후 10:00:00",
         "type": "system",
         "message": "📊 데이터 자동 수집 (187 DL)"
-      },
-      {
-        "time": "2026/12/16 오후 2:00:00",
-        "type": "system",
-        "message": "📊 데이터 자동 수집 (184 DL)"
       }
     ]
   }
